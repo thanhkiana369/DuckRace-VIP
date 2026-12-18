@@ -24,7 +24,7 @@
       --text-main: #0f172a;
     }
 
-    * {
+- {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
     }
@@ -433,6 +433,7 @@
               Lớp 6A1
             </span>
           </div>
+          <div class="text-[11px] font-extrabold text-pink-600/90 leading-tight mt-0.5">✨ Miss.ThanhKiana</div>
           <div class="text-xs font-bold text-slate-500 flex items-center gap-2 mt-0.5 flex-wrap">
             <span>Đã gọi: <strong id="called-counter" class="text-sky-700">0 / 18</strong></span>
             <span>•</span>
@@ -514,6 +515,7 @@
               🔄 Chơi lại từ đầu
             </button>
           </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-extrabold text-pink-600/90">✨ Miss.ThanhKiana</div>
         </div>
       </div>
     </div>
@@ -715,6 +717,7 @@
             </button>
           </div>
         </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-center text-xs font-extrabold text-pink-600/90">✨ Miss.ThanhKiana</div>
       </div>
     </div>
   </div>
@@ -733,10 +736,10 @@
       <!-- Thanh 2 Tab -->
       <div class="flex border-b-2 border-slate-200 bg-slate-50 px-5 pt-3 gap-2 shrink-0">
         <button id="tab-btn-students" onclick="switchTeacherTab('students')" class="px-5 py-2.5 rounded-t-2xl font-black text-sm md:text-base border-2 border-b-0 border-sky-500 bg-white text-sky-700 cursor-pointer">
-          1. Học sinh & Ảnh
+1. Học sinh & Ảnh
         </button>
         <button id="tab-btn-questions" onclick="switchTeacherTab('questions')" class="px-5 py-2.5 rounded-t-2xl font-black text-sm md:text-base border-2 border-b-0 border-transparent bg-slate-200/70 text-slate-600 hover:bg-slate-200 cursor-pointer">
-          2. Câu hỏi & Đồng hồ
+2. Câu hỏi & Đồng hồ
         </button>
       </div>
 
@@ -943,7 +946,7 @@
 
   <script>
     /* =========================================================================
-       1. DỮ LIỆU MẶC ĐỊNH DUY NHẤT (NẰM GIỮA 2 DẤU MỐC ĐỂ XUẤT FILE HTML RIÊNG)
+1. DỮ LIỆU MẶC ĐỊNH DUY NHẤT (NẰM GIỮA 2 DẤU MỐC ĐỂ XUẤT FILE HTML RIÊNG)
        ========================================================================= */
     /*__APP_DATA_START__*/
     const DEFAULT_APP_DATA = {
@@ -1099,7 +1102,7 @@
     /*__APP_DATA_END__*/
 
     /* =========================================================================
-       2. BIẾN TRẠNG THÁI & BẢNG MÀU PHỤ KIỆN VỊT
+2. BIẾN TRẠNG THÁI & BẢNG MÀU PHỤ KIỆN VỊT
        ========================================================================= */
     const DUCK_ACCESSORY_COLORS = [
       { hat: "#ef4444", ring: "#fca5a5", badge: "#dc2626" },
@@ -1155,7 +1158,7 @@
     let pendingPhotoStudentIdx = -1;
 
     /* =========================================================================
-       3. ẢNH ĐẠI DIỆN HOẠT HÌNH SVG TÍCH HỢP SẴN & BỘ NHỚ ĐỆM ẢNH CANVAS
+3. ẢNH ĐẠI DIỆN HOẠT HÌNH SVG TÍCH HỢP SẴN & BỘ NHỚ ĐỆM ẢNH CANVAS
        ========================================================================= */
     function generateCuteSvgAvatar(idx, name) {
       const bgColors = ["#cffafe", "#fef3c7", "#fce7f3", "#dcfce7", "#e0e7ff", "#ffedd5", "#f3e8ff", "#fae8ff"];
@@ -1204,7 +1207,7 @@
     }
 
     /**
-     * Tải trước ảnh đại diện (ảnh thật hoặc SVG) thành HTMLImageElement để vẽ mượt 60fps lên Canvas
+- Tải trước ảnh đại diện (ảnh thật hoặc SVG) thành HTMLImageElement để vẽ mượt 60fps lên Canvas
      */
     function preloadAvatarImages() {
       avatarImageCache.clear();
@@ -1222,7 +1225,7 @@
     }
 
     /* =========================================================================
-       4. HỆ THỐNG ÂM THANH WEB AUDIO API (NGOẠI TUYẾN 100%)
+4. HỆ THỐNG ÂM THANH WEB AUDIO API (NGOẠI TUYẾN 100%)
        ========================================================================= */
     function ensureAudioCtx() {
       if (!audioCtx) {
@@ -1443,7 +1446,7 @@
     }
 
     /* =========================================================================
-       5. PHÁO GIẤY (CONFETTI CANVAS)
+5. PHÁO GIẤY (CONFETTI CANVAS)
        ========================================================================= */
     const confettiCanvas = document.getElementById("confetti-canvas");
     const confettiCtx = confettiCanvas.getContext("2d");
@@ -1502,7 +1505,7 @@
     }
 
     /* =========================================================================
-       6. LƯU TRỮ & NẠP DỮ LIỆU (CHỐNG MẤT DỮ LIỆU KHI MỞ LẠI)
+6. LƯU TRỮ & NẠP DỮ LIỆU (CHỐNG MẤT DỮ LIỆU KHI MỞ LẠI)
        ========================================================================= */
     function deepClone(obj) {
       return JSON.parse(JSON.stringify(obj));
@@ -1557,7 +1560,7 @@
     }
 
     /* =========================================================================
-       7. SÂN KHẤU ĐƯỜNG ĐUA SÔNG NƯỚC 2.5D & CƠ CHẾ ĐUA VỊT 60FPS
+7. SÂN KHẤU ĐƯỜNG ĐUA SÔNG NƯỚC 2.5D & CƠ CHẾ ĐUA VỊT 60FPS
        ========================================================================= */
     function resizeRaceCanvas() {
       const wrap = document.getElementById("race-stage-wrap");
@@ -1595,7 +1598,7 @@
     }
 
     /**
-     * Khởi tạo đàn vịt tại vạch xuất phát (tự căn chỉnh đẹp mắt cho 5 đến 50 học sinh)
+- Khởi tạo đàn vịt tại vạch xuất phát (tự căn chỉnh đẹp mắt cho 5 đến 50 học sinh)
      */
     function prepareRacersForNextHeat() {
       const avail = getAvailableStudentIndices();
@@ -1696,7 +1699,7 @@
     }
 
     /**
-     * Bắt đầu chặng đua: Đếm ngược 3 - 2 - 1 - BẮT ĐẦU! rồi đàn vịt bứt tốc
+- Bắt đầu chặng đua: Đếm ngược 3 - 2 - 1 - BẮT ĐẦU! rồi đàn vịt bứt tốc
      */
     function startDuckRace() {
       if (raceState !== "idle") return;
@@ -1861,7 +1864,7 @@
     }
 
     /**
-     * Vẽ toàn bộ khung hình đường đua 2.5D 60fps
+- Vẽ toàn bộ khung hình đường đua 2.5D 60fps
      */
     function drawRaceFrame(now) {
       const dt = lastFrameTime ? Math.min(0.05, (now - lastFrameTime) / 1000) : 0.016;
@@ -2172,7 +2175,7 @@
     }
 
     /* =========================================================================
-       8. XỬ LÝ CÁN ĐÍCH, VINH DANH & KIỂM TRA BÀI CŨ
+8. XỬ LÝ CÁN ĐÍCH, VINH DANH & KIỂM TRA BÀI CŨ
        ========================================================================= */
     function pickUniqueQuestion(type) {
       const pool = type === "mcq" ? appData.mcqQuestions : appData.essayQuestions;
@@ -2410,7 +2413,7 @@
     }
 
     /* =========================================================================
-       9. ĐỒNG HỒ ĐẾM NGƯỢC TRẢ LỜI CÂU HỎI
+9. ĐỒNG HỒ ĐẾM NGƯỢC TRẢ LỜI CÂU HỎI
        ========================================================================= */
     function startCountdownTimer(seconds) {
       stopCountdownTimer();
@@ -2481,7 +2484,7 @@
     }
 
     /* =========================================================================
-       10. BẢNG TỔNG KẾT & XUẤT EXCEL
+10. BẢNG TỔNG KẾT & XUẤT EXCEL
        ========================================================================= */
     function openSummaryModal() {
       const tbody = document.getElementById("summary-tbody");
@@ -2571,7 +2574,7 @@
     }
 
     /* =========================================================================
-       11. CHẾ ĐỘ GIÁO VIÊN (QUẢN LÝ LỚP, ẢNH NÉN 250x250, CÂU HỎI & XUẤT HTML)
+11. CHẾ ĐỘ GIÁO VIÊN (QUẢN LÝ LỚP, ẢNH NÉN 250x250, CÂU HỎI & XUẤT HTML)
        ========================================================================= */
     function openTeacherModal() {
       if (raceState === "racing" || raceState === "countdown") return;
@@ -2668,7 +2671,7 @@
     }
 
     /**
-     * Tự động cắt vuông (crop giữa) và nén ảnh tối đa 250x250px (JPEG chất lượng 0.7)
+- Tự động cắt vuông (crop giữa) và nén ảnh tối đa 250x250px (JPEG chất lượng 0.7)
      */
     function compressAndCropImage(file, maxSize = 250, quality = 0.7) {
       return new Promise((resolve, reject) => {
@@ -3157,8 +3160,8 @@
     }
 
     /**
-     * Xuất file HTML hoàn chỉnh đã nhúng cứng dữ liệu lớp học, ảnh nén và câu hỏi vào mã nguồn
-     * kèm storageKey mới theo thời gian xuất để không xung đột bộ nhớ cũ.
+- Xuất file HTML hoàn chỉnh đã nhúng cứng dữ liệu lớp học, ảnh nén và câu hỏi vào mã nguồn
+- kèm storageKey mới theo thời gian xuất để không xung đột bộ nhớ cũ.
      */
     function exportCustomHtmlFile() {
       syncDraftCommonFields();
@@ -3193,7 +3196,7 @@
     }
 
     /* =========================================================================
-       12. TIỆN ÍCH CHUNG (MODAL, TOAST, FULLSCREEN, PHÍM TẮT)
+12. TIỆN ÍCH CHUNG (MODAL, TOAST, FULLSCREEN, PHÍM TẮT)
        ========================================================================= */
     function closeModal(id) {
       const el = document.getElementById(id);
@@ -3288,7 +3291,7 @@
     }
 
     /* =========================================================================
-       13. KHỞI CHẠY ỨNG DỤNG & VÒNG LẶP ANIMATION 60FPS
+13. KHỞI CHẠY ỨNG DỤNG & VÒNG LẶP ANIMATION 60FPS
        ========================================================================= */
     document.addEventListener("DOMContentLoaded", () => {
       // Chụp mã nguồn HTML nguyên bản TRƯỚC khi render động để xuất file HTML của riêng lớp học
